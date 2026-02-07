@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+    background:whitesmoke;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  #container {
+    margin:10px;
+    padding: 10px;
+  }
+.logos{
+    display: flex;
+    justify-content: space-between;
+    padding:0px 20px 0px 20px;
+    align-items: center;
+    background-color:#17A2B8;
+}
+.buttons
+{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin:10px;
+}
+.left
+{
+    display: flex;
+    gap: 10px;
+}
+     .btn{
+      padding: 10px 20px;
+      border-radius: 5px;
+      border: none;
+      background-color: rgb(31, 184, 208);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: rgb(6, 146, 168);
+    }
+
+    </style>
+    <title>Java-Test:</title>
+</head>
+<body>
+    <div class="logos">
+        <img height="54" width="54" src="profile.jpg" style="border-radius: 25px;">
+        <div class="heading" style="text-align: center;">
+            <h2>Welcome To <b style="color:whitesmoke; font-size: 23px;">CodeCraft</b></h2>
+        </div>
+        <img  height="54" width ="54" src="https://leavesinternational.com/wp-content/uploads/2023/02/Vignan_logo.png" alt="Vignan_logo">
+    </div>
+    <h1 style="margin-left:25px;">Java-Test:</h1>
+    <div id="container">
+    <form id="quizForm">
+        <div>
+            <p>1. Who developed the Java programming language?</p>
+            <label><input type="radio" name="q1" value="a"> A. Bjarne Stroustrup</label><br>
+            <label><input type="radio" name="q1" value="b"> B. Dennis Ritchie</label><br>
+            <label><input type="radio" name="q1" value="c"> C. James Gosling</label><br>
+            <label><input type="radio" name="q1" value="d"> D. Guido van Rossum</label>
+        </div>
+        
+        <div>
+            <p>2. Which of the following is NOT a keyword in Java?</p>
+            <label><input type="radio" name="q2" value="a"> A. static</label><br>
+            <label><input type="radio" name="q2" value="b"> B. Boolean</label><br>
+            <label><input type="radio" name="q2" value="c"> C. private</label><br>
+            <label><input type="radio" name="q2" value="d"> D. volatile</label><br>
+        </div>
+        
+        <div>
+            <p>3. What is the default value of a local variable in Java?</p>
+            <label><input type="radio" name="q3" value="a"> A. 0</label><br>
+            <label><input type="radio" name="q3" value="b"> B. null</label><br>
+            <label><input type="radio" name="q3" value="c"> C. undefined</label><br>
+            <label><input type="radio" name="q3" value="d"> D. It must be initialized explicitly</label><br>
+        </div>
+        
+        <div>
+            <p>4. Which of the following is used to include packages in Java?</p>
+            <label><input type="radio" name="q4" value="a"> A. #include</label><br>
+            <label><input type="radio" name="q4" value="b"> B. import</label><br>
+            <label><input type="radio" name="q4" value="c"> C. using</label><br>
+            <label><input type="radio" name="q4" value="d"> D. include</label><br>
+        </div>
+        
+        <div>
+            <p>5. Which symbol is used to end a statement in Java?</p>
+            <label><input type="radio" name="q5" value="a"> A. Colon :</label><br>
+            <label><input type="radio" name="q5" value="b"> B. Comma ,</label><br>
+            <label><input type="radio" name="q5" value="c"> C. Semicolon ;</label><br>
+            <label><input type="radio" name="q5" value="d"> D. Period .</label><br>
+        </div>
+        
+        <div>
+            <p>6. What is the purpose of the main method in Java?</p>
+            <label><input type="radio" name="q6" value="a"> A. It is the entry point of a Java program</label><br>
+            <label><input type="radio" name="q6" value="b"> B. It imports packages</label><br>
+            <label><input type="radio" name="q6" value="c"> C. It initializes classes</label><br>
+            <label><input type="radio" name="q6" value="d"> D. It declares variables</label><br>
+        </div>
+        
+        <div>
+            <p>7. Which operator is used to access methods of an object in Java?</p>
+            <label><input type="radio" name="q7" value="a"> A. . (dot)</label><br>
+            <label><input type="radio" name="q7" value="b"> B. -> (arrow)</label><br>
+            <label><input type="radio" name="q7" value="c"> C. & (address-of)</label><br>
+            <label><input type="radio" name="q7" value="d"> D. * (dereference)</label><br>
+        </div>
+        
+        <div>
+            <p>8. What is the size of an int in Java?</p>
+            <label><input type="radio" name="q8" value="a"> A. 2 bytes</label><br>
+            <label><input type="radio" name="q8" value="b"> B. 4 bytes</label><br>
+            <label><input type="radio" name="q8" value="c"> C. 8 bytes</label><br>
+            <label><input type="radio" name="q8" value="d"> D. Depends on the platform</label><br>
+        </div>
+        
+        <div>
+            <p>9. Which of the following is a valid variable name in Java?</p>
+            <label><input type="radio" name="q9" value="a"> A. 1stNumber</label><br>
+            <label><input type="radio" name="q9" value="b"> B. num-value</label><br>
+            <label><input type="radio" name="q9" value="c"> C. num_value</label><br>
+            <label><input type="radio" name="q9" value="d"> D. class</label><br>
+        </div>
+        
+        <div>
+            <p>10. What is the purpose of the return statement in Java?</p>
+            <label><input type="radio" name="q10" value="a"> A. To exit the program</label><br>
+            <label><input type="radio" name="q10" value="b"> B. To return a value from a method</label><br>
+            <label><input type="radio" name="q10" value="c"> C. To declare a variable</label><br>
+            <label><input type="radio" name="q10" value="d"> D. To import packages</label><br>
+        </div><br>
+
+        <div class="buttons">
+            <div class="left">
+        <button class="btn" type="button" onclick="submitQuiz()">Submit Quiz</button>
+
+        <button class="btn" type="button" onclick="retakeQuiz()">Retake Quiz</button>
+        </div>
+        <button class="btn" type="button" onclick="location.href='index.html';">Back to home</button>
+        </div>
+        <div>
+            <h2 id="result"></h2>
+        </div>
+    </form>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            q1: "c", q2: "b", q3: "d", q4: "b", q5: "c", q6: "a", q7: "a", q8: "b", q9: "c", q10: "b"
+        };
+
+        function submitQuiz() {
+            const form = document.getElementById("quizForm");
+            let score = 0;
+            let totalQuestions = Object.keys(correctAnswers).length;
+            let unanswered = false;
+
+            for (let question in correctAnswers) {
+                const selectedOption = form[question].value;
+                if (!selectedOption) {
+                    unanswered = true;
+                } else if (selectedOption === correctAnswers[question]) {
+                    score++;
+                }
+            }
+
+            const result = document.getElementById("result");
+            if (unanswered) {
+                result.textContent = "Please answer all questions before submitting.";
+            } else {
+                result.textContent = `Your score is: ${score}/${totalQuestions}`;
+            }
+        }
+
+        function retakeQuiz() {
+            const form = document.getElementById("quizForm");
+            form.reset();
+            document.getElementById("result").textContent = "";
+        }
+    </script>
+</body>
+</html>

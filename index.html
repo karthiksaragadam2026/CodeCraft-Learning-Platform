@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <style>
+    body {
+      background: whitesmoke;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .logos {
+      display: flex;
+      justify-content: space-between;
+      padding: 0px 20px;
+      align-items: center;
+      background-color: #17A2B8;
+    }
+
+    #content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin: 15px;
+      padding: 10px 20px;
+    }
+
+    #content div {
+      background: #fff;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    #content div:hover {
+      transform: scale(1.05);
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 5px;
+      border: none;
+      background-color: rgb(31, 184, 208);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: rgb(6, 146, 168);
+    }
+
+    .footer-container {
+      width: 90%;
+      padding: 20px;
+      margin: 20px auto;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .details-and-feedback {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .details {
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logos">
+    <img height="54" width="54" src="profile.jpg" alt="Description of the image" style="border-radius: 25px;">
+    <div class="heading" style="text-align: center;">
+      <h2>Welcome To <b style="color:whitesmoke; font-size: 23px;">CodeCraft</b></h2>
+    </div>
+    <img height="54" width="54" src="https://leavesinternational.com/wp-content/uploads/2023/02/Vignan_logo.png" alt="Vignan_logo">
+  </div>
+
+  <div class="introduction">
+    <h3 style="padding: 20px 40px; text-align: center;">
+      Welcome to the ultimate platform for students to learn, practice, and excel in coding! Designed to ignite your passion for programming, our website is a comprehensive space where education meets real-world application. Whether you're a beginner taking your first steps into the world of code or an advanced coder looking to hone your skills, we have something for everyone.<br><br>
+      Start your coding adventure today and turn your aspirations into achievements—one line of code at a time!<br><br>
+    </h3>
+  </div>
+
+  <div id="content">
+    <div>
+      <a href="page1.html" style="text-decoration: none; color: inherit;">
+        <h2>C Programming</h2>
+        <button>Learn</button>
+      </a>
+    </div>
+    <div>
+      <a href="page2.html" style="text-decoration: none; color: inherit;">
+        <h2>Python</h2>
+        <button>Learn</button>
+      </a>
+    </div>
+    <div>
+      <a href="page3.html" style="text-decoration: none; color: inherit;">
+        <h2>Java</h2>
+        <button>Learn</button>
+      </a>
+    </div>
+    <div>
+      <a href="page4.html" style="text-decoration: none; color: inherit;">
+        <h2>Html</h2>
+        <button>Learn</button>
+      </a>
+    </div>
+    <div>
+      <h2>Css</h2>
+      <button>Learn</button>
+    </div>
+    <div>
+      <h2>Java Script</h2>
+      <button>Learn</button>
+    </div>
+  </div>
+
+  <div class="footer-container">
+    <div class="details-and-feedback">
+      <div class="details">
+        <h3>Admin Details:</h3>
+        <p>Name: Saragadam Karthik</p>
+        <p>Email: karthiksaragadam1@gmail.com</p>
+        <p>Mobile: +91-9032151825</p>
+      </div>
+      <div class="feedback-form" style="text-align: right;">
+        <p style="text-align:left;">Feedback:</p>
+        <form onsubmit="submitFeedback(event)">
+          <textarea style="width: 400px; height: 150px;" placeholder="enter your feedback here...." id="feedback" name="feedback" required></textarea><br>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function submitFeedback(event) {
+      event.preventDefault();
+      alert("Your feedback is submitted");
+    }
+  </script>
+
+
+</body>
+</html>

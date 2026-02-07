@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background:whitesmoke;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+        #container {
+            margin:10px;
+            padding: 10px;
+        }
+        .logos{
+            display: flex;
+            justify-content: space-between;
+            padding:0px 20px 0px 20px;
+            align-items: center;
+            background-color:#17A2B8;
+        }
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin:10px;
+        }
+        .left {
+            display: flex;
+            gap: 10px;
+        }
+        .btn{
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            background-color: rgb(31, 184, 208);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: rgb(6, 146, 168);
+        }
+    </style>
+    <title>HTML-Test:</title>
+</head>
+<body>
+    <div class="logos">
+        <img height="54" width="54" src="profile.jpg" style="border-radius: 25px;">
+        <div class="heading" style="text-align: center;">
+            <h2>Welcome To <b style="color:whitesmoke; font-size: 23px;">CodeCraft</b></h2>
+        </div>
+        <img height="54" width="54" src="https://leavesinternational.com/wp-content/uploads/2023/02/Vignan_logo.png" alt="Vignan_logo">
+    </div>
+    <h1 style="margin-left:25px;">HTML-Test:</h1>
+    <div id="container">
+        <form id="quizForm">
+            <div>
+                <p>1. What does HTML stand for?</p>
+                <label><input type="radio" name="q1" value="a"> A. Hyper Trainer Marking Language</label><br>
+                <label><input type="radio" name="q1" value="b"> B. Hyper Text Markup Language</label><br>
+                <label><input type="radio" name="q1" value="c"> C. Hyper Text Markdown Language</label><br>
+                <label><input type="radio" name="q1" value="d"> D. High Text Machine Language</label>
+            </div>
+
+            <div>
+                <p>2. Which HTML tag is used to define an internal style sheet?</p>
+                <label><input type="radio" name="q2" value="a"> A. &lt;script&gt;</label><br>
+                <label><input type="radio" name="q2" value="b"> B. &lt;css&gt;</label><br>
+                <label><input type="radio" name="q2" value="c"> C. &lt;style&gt;</label><br>
+                <label><input type="radio" name="q2" value="d"> D. &lt;link&gt;</label>
+            </div>
+
+            <div>
+                <p>3. Which tag is used to create a hyperlink in HTML?</p>
+                <label><input type="radio" name="q3" value="a"> A. &lt;link&gt;</label><br>
+                <label><input type="radio" name="q3" value="b"> B. &lt;a&gt;</label><br>
+                <label><input type="radio" name="q3" value="c"> C. &lt;href&gt;</label><br>
+                <label><input type="radio" name="q3" value="d"> D. &lt;hyper&gt;</label>
+            </div>
+
+            <div>
+                <p>4. What is the correct HTML element for inserting a line break?</p>
+                <label><input type="radio" name="q4" value="a"> A. &lt;br&gt;</label><br>
+                <label><input type="radio" name="q4" value="b"> B. &lt;lb&gt;</label><br>
+                <label><input type="radio" name="q4" value="c"> C. &lt;break&gt;</label><br>
+                <label><input type="radio" name="q4" value="d"> D. &lt;newline&gt;</label>
+            </div>
+
+            <div>
+                <p>5. Which tag is used to define a table row?</p>
+                <label><input type="radio" name="q5" value="a"> A. &lt;td&gt;</label><br>
+                <label><input type="radio" name="q5" value="b"> B. &lt;th&gt;</label><br>
+                <label><input type="radio" name="q5" value="c"> C. &lt;tr&gt;</label><br>
+                <label><input type="radio" name="q5" value="d"> D. &lt;table&gt;</label>
+            </div>
+
+            <div>
+                <p>6. Which tag is used to display an image in HTML?</p>
+                <label><input type="radio" name="q6" value="a"> A. &lt;pic&gt;</label><br>
+                <label><input type="radio" name="q6" value="b"> B. &lt;img&gt;</label><br>
+                <label><input type="radio" name="q6" value="c"> C. &lt;src&gt;</label><br>
+                <label><input type="radio" name="q6" value="d"> D. &lt;image&gt;</label>
+            </div>
+
+            <div>
+                <p>7. Which tag is used to create an unordered list?</p>
+                <label><input type="radio" name="q7" value="a"> A. &lt;ul&gt;</label><br>
+                <label><input type="radio" name="q7" value="b"> B. &lt;ol&gt;</label><br>
+                <label><input type="radio" name="q7" value="c"> C. &lt;list&gt;</label><br>
+                <label><input type="radio" name="q7" value="d"> D. &lt;li&gt;</label>
+            </div>
+
+            <div>
+                <p>8. What is the correct HTML for making a text bold?</p>
+                <label><input type="radio" name="q8" value="a"> A. &lt;bold&gt;</label><br>
+                <label><input type="radio" name="q8" value="b"> B. &lt;strong&gt;</label><br>
+                <label><input type="radio" name="q8" value="c"> C. &lt;b&gt;</label><br>
+                <label><input type="radio" name="q8" value="d"> D. Both B and C</label>
+            </div>
+
+            <div>
+                <p>9. Which of the following is the correct way to comment in HTML?</p>
+                <label><input type="radio" name="q9" value="a"> A. // Comment //</label><br>
+                <label><input type="radio" name="q9" value="b"> B. &lt;!-- Comment --&gt;</label><br>
+                <label><input type="radio" name="q9" value="c"> C. /* Comment */</label><br>
+                <label><input type="radio" name="q9" value="d"> D. # Comment</label>
+            </div>
+
+            <div>
+                <p>10. Which doctype declaration is used for HTML5?</p>
+                <label><input type="radio" name="q10" value="a"> A. &lt;!DOCTYPE HTML PUBLIC&gt;</label><br>
+                <label><input type="radio" name="q10" value="b"> B. &lt;DOCTYPE html SYSTEM&gt;</label><br>
+                <label><input type="radio" name="q10" value="c"> C. &lt;!DOCTYPE html&gt;</label><br>
+                <label><input type="radio" name="q10" value="d"> D. &lt;html5&gt;</label>
+            </div><br>
+
+            <div class="buttons">
+                <div class="left">
+                    <button class="btn" type="button" onclick="submitQuiz()">Submit Quiz</button>
+                    <button class="btn" type="button" onclick="retakeQuiz()">Retake Quiz</button>
+                </div>
+                <button class="btn" type="button" onclick="location.href='index.html';">Back to home</button>
+            </div>
+
+            <div>
+                <h2 id="result"></h2>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            q1: "b", q2: "c", q3: "b", q4: "a", q5: "c", q6: "b", q7: "a", q8: "d", q9: "b", q10: "c"
+        };
+
+        function submitQuiz() {
+            const form = document.getElementById("quizForm");
+            let score = 0;
+            let totalQuestions = Object.keys(correctAnswers).length;
+            let unanswered = false;
+
+            for (let question in correctAnswers) {
+                const selectedOption = form[question].value;
+                if (!selectedOption) {
+                    unanswered = true;
+                } else if (selectedOption === correctAnswers[question]) {
+                    score++;
+                }
+            }
+
+            const result = document.getElementById("result");
+            if (unanswered) {
+                result.textContent = "Please answer all questions before submitting.";
+            } else {
+                result.textContent = `Your score is: ${score}/${totalQuestions}`;
+            }
+        }
+
+        function retakeQuiz() {
+            const form = document.getElementById("quizForm");
+            form.reset();
+            document.getElementById("result").textContent = "";
+        }
+    </script>
+</body>
+</html>
